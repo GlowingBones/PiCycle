@@ -77,7 +77,8 @@ Connect to the Pi remotely using the IP address assigned by your network.
 
 WiFi is configured when flashing the OS image. You can change networks from the web interface.
 
-## Troubleshooting
+<details>
+<summary><h2>Troubleshooting</h2></summary>
 
 **Device not recognized over USB**
 - Ensure you're using the USB data port, not the power-only port
@@ -88,6 +89,8 @@ WiFi is configured when flashing the OS image. You can change networks from the 
 - Verify your computer received an IP address in the `10.55.0.x` range
 - Try disabling other network interfaces temporarily
 - Clear your browser cache or try incognito mode
+
+</details>
 
 ## Safety and legal
 
